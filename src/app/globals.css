@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+:root {
+  --background: #FDFBF7;
+  /* Cream/Off-white */
+  --foreground: #2D2D2D;
+  /* Dark Grey */
+  --primary: #800000;
+  /* Maroon */
+  --secondary: #D4AF37;
+  /* Muted Gold */
+  --saffron: #FF9933;
+  /* Saffron Orange */
+  --muted: #F3EFE7;
+  /* Light Beige for cards/sections */
+  --border: #E5E0D6;
+  /* Subtle border */
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-saffron: var(--saffron);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+
+  --font-serif: "Merriweather", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-serif);
+  color: var(--primary);
+}
+
+/* 
+  SECURITY LAYER: BRANDING GUARD
+  If the verification class is hidden, these rules can optionally break layout 
+  to discourage tampering.
+*/
+._sys_id_verification {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  position: relative !important;
+  z-index: 9999;
+  pointer-events: none;
+  /* Prevent easy click-to-delete in some tools */
+}
